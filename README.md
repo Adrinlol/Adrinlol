@@ -1,11 +1,14 @@
 
 ## Lasha Kakabadze - @Adrinlol
 
-Hi, I'm [Lasha](https://www.adrinlol.com) - Senior React Developer with over 6 years of experience blending the design with programming skills to deliver an immersive and engaging user experience through efficient website development, proactive feature optimization, and relentless debugging. 
+Hi, I'm [Lasha](https://www.adrinlol.com) - Senior React Developer with over 6 years of experience designing and building web applications from the ground up.
+
+Recognized as a Top Rated Plus Freelancer on [Upwork](https://www.upwork.com/freelancers/kakabadze) (top 3% of talent), I’ve developed scalable, high-performance web applications for startups and enterprises.
 
 Creator and maintainer of several JavaScript libraries and open-source contributor.
 
 While you're here, check out my [personal portfolio](https://www.adrinlol.com).
+
 
 ## Popular Projects
 
