@@ -1,8 +1,6 @@
 ## Lasha Kakabadze (@Adrinlol)
 
-Hi, I’m Lasha - a Senior React Engineer with over 7 years of experience building and scaling frontend products, mostly in startup environments.
-
-I’ve worked on everything from early MVPs to production systems, with a strong focus on frontend architecture, performance, and making complex data usable. I’m comfortable wearing multiple hats and taking ownership from design discussions through to production delivery.
+Hi, I’m Lasha. Senior Frontend Engineer specializing in React, Next.js, TypeScript, and modern frontend architecture. Strong background in frontend performance optimization, state management, design systems, and delivering production software in fast-paced startup environments. 
 
 I’m also a **Top Rated Plus freelancer on [Upwork](https://www.upwork.com/freelancers/kakabadze)** (top 3%), where I’ve worked closely with founders and product teams to ship high-quality, long-term solutions.
 
